@@ -182,7 +182,7 @@ export default function App() {
         ? { ...JSON.parse(saved), currency: '₱' }
         : {
             facilityName: 'Dinking Station',
-            tagline: 'Paddle thirsty? Refuel. Recharge. Repeat. Dink it here.',
+            tagline: 'Find joy everyday, in every dink.',
             currency: '₱'
           };
     } catch {
