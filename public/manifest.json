@@ -1,0 +1,17 @@
+{
+  "name": "Dinking Station Court Scheduler",
+  "short_name": "Dinking Station",
+  "description": "Paddle thirsty? Refuel. Recharge. Repeat. Dink it here.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#15803d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#15803d"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#86efac" stroke-width="6" stroke-opacity="0.35"/>
+  <g transform="translate(256,256) rotate(-32) translate(-256,-256)">
+    <rect x="234" y="310" width="44" height="125" rx="14" fill="#1e293b"/>
+    <rect x="230" y="395" width="52" height="44" rx="10" fill="#ea580c"/>
+    <rect x="150" y="85" width="212" height="245" rx="68" fill="#f97316" stroke="#ffffff" stroke-width="10"/>
+    <circle cx="215" cy="160" r="8" fill="#15803d" opacity="0.45"/>
+    <circle cx="256" cy="160" r="8" fill="#15803d" opacity="0.45"/>
+    <circle cx="297" cy="160" r="8" fill="#15803d" opacity="0.45"/>
+    <circle cx="215" cy="205" r="8" fill="#15803d" opacity="0.45"/>
+    <circle cx="256" cy="205" r="8" fill="#15803d" opacity="0.45"/>
+    <circle cx="297" cy="205" r="8" fill="#15803d" opacity="0.45"/>
+    <circle cx="215" cy="250" r="8" fill="#15803d" opacity="0.45"/>
+    <circle cx="256" cy="250" r="8" fill="#15803d" opacity="0.45"/>
+    <circle cx="297" cy="250" r="8" fill="#15803d" opacity="0.45"/>
+  </g>
+  <circle cx="368" cy="356" r="46" fill="#fef08a" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="354" cy="344" r="5" fill="#ca8a04"/>
+  <circle cx="380" cy="346" r="5" fill="#ca8a04"/>
+  <circle cx="366" cy="368" r="5" fill="#ca8a04"/>
+</svg>
